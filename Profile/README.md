@@ -31,7 +31,7 @@ Our organization is dedicated to creating high-quality applications, solving rea
 ## 🎓 Antor Biswas
 
 * 💼 Software Developer
-* 🎓 B.Sc. in Computer Science & Engineering *(IoT)*
+* 🎓 B.Tech. in Computer Science & Engineering *(IoT & Cyber Security with Blockchain Technology)*
 * 🏫 Institute of Engineering & Management (IEM)
 * 📚 4th Year Student
 
